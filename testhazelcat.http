@@ -1,0 +1,9 @@
+### Get value from Hazelcast map
+GET http://localhost:8080/get?key=myKey
+Accept: application/json
+
+###
+
+### Put value into Hazelcast map
+POST http://localhost:8080/put?key=myKey&value=myValue
+Content-Type: application/json
